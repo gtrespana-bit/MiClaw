@@ -30,4 +30,4 @@ Se transmiten bienhechurías y derechos posesorios, no dominio registrado del te
 
 ## Impresión y custodia
 
-Todos los Word y PDF se configuran en tamaño Carta, 8,5 × 11 pulgadas. Para impresión estable usar el PDF, a tamaño real 100 %. Si se edita Word, exportar de nuevo a PDF y revisar la paginación. Rubricar cada página y anexos, identificar testigos y suscribir los ejemplares convenidos. Conservar originales, títulos cancelados y comprobantes. Los archivos contienen información personal y patrimonial: evitar su difusión pública.
+Todos los Word y PDF se configuran en tamaño A4, 210 × 297 mm. Para impresión estable usar el PDF, a tamaño real 100 %. Si se edita Word, exportar de nuevo a PDF y revisar la paginación. Rubricar cada página y anexos, identificar testigos y suscribir los ejemplares convenidos. Conservar originales, títulos cancelados y comprobantes. Los archivos contienen información personal y patrimonial: evitar su difusión pública.

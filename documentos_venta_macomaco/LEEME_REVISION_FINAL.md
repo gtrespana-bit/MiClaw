@@ -26,7 +26,7 @@ El plano firmado y las seis letras de cambio deben existir y cumplir sus requisi
 
 Cada documento se conserva en Word editable, Markdown de lectura y PDF. La guía se mantiene separada del clausulado. El PDF consolidado contiene la guía y los cuatro documentos con sus constancias complementarias.
 
-Todos los archivos se configuran en **tamaño Carta (8,5 × 11 pulgadas)**. Imprimir al 100 %. Si se modifica Word, exportar de nuevo a PDF y comprobar la paginación antes de firmar.
+Todos los archivos se configuran en **tamaño A4 (210 × 297 mm), como el compromiso original**. Imprimir al 100 %. Si se modifica Word, exportar de nuevo a PDF y comprobar la paginación antes de firmar.
 
 ## Comprobaciones
 
@@ -36,13 +36,19 @@ Se comprueban la aritmética (5.000 + 40.000 + 6 × 5.000 = 75.000), el cronogra
 
 El usuario autorizó expresamente publicar los documentos completos tras conocer el carácter público del repositorio e indicó que lo cambiaría a privado por su cuenta. No se ha cambiado su visibilidad. La posterior privatización no elimina posibles copias de terceros. El PDF original aportado no se ha incorporado.
 
+## Diseño similar al compromiso original
+
+Esta edición cambia la presentación, no los acuerdos económicos ni los vencimientos. Se usa texto negro de 11 puntos, interlineado amplio de 24 puntos, párrafos justificados, cláusulas con encabezado en negrita dentro del párrafo, márgenes de 57,6 puntos y tamaño A4. Se retiraron los colores y los encabezados decorativos. Las hojas de firmas mantienen interlineado más compacto para agrupar a las partes y testigos en una página.
+
+Por instrucción expresa del usuario se reproduce el membrete textual del original: «Luis A. Guzmán P.» e «I.P.S.A. N° 236.552», al inicio de los documentos y de los formularios separados. No se incorpora a la guía de uso. La tipografía del cuerpo en Word es Arial y en PDF su equivalente de aspecto Helvetica; el original utiliza Tahoma. No se han copiado firmas ni sellos ni se afirma que el abogado haya aprobado o revisado esta edición.
+
 ## Paginación PDF
 
 | Archivo | Páginas |
 | --- | ---: |
 | `00_Guia_revision.pdf` | 2 |
-| `01_Acta_entrega_condicionada.pdf` | 5 |
-| `02_Reconocimiento_deuda.pdf` | 5 |
-| `03_Venta_cesion_definitiva.pdf` | 7 |
-| `04_Aclaratoria_30_dias.pdf` | 3 |
-| `Paquete_venta_bienhechurias_REVISION.pdf` | 22 |
+| `01_Acta_entrega_condicionada.pdf` | 6 |
+| `02_Reconocimiento_deuda.pdf` | 7 |
+| `03_Venta_cesion_definitiva.pdf` | 9 |
+| `04_Aclaratoria_30_dias.pdf` | 4 |
+| `Paquete_venta_bienhechurias_REVISION.pdf` | 28 |
