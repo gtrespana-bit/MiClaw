@@ -1,4 +1,4 @@
-# ACLARATORIA Y ADENDA MODIFICATORIA DEL PLAZO DEL SEGUNDO PAGO Y DEL CRONOGRAMA DEL SALDO
+# ACLARATORIA Y ADENDA MODIFICATORIA DEL PLAZO DEL SEGUNDO PAGO, CRONOGRAMA DEL SALDO Y MODALIDAD PRIVADA DE OTORGAMIENTO
 
 ## Comparecientes
 
@@ -6,7 +6,7 @@ RUBÉN ROMERO RAMOS, de nacionalidad española, mayor de edad, titular del pasap
 
 ## PRIMERA. Identificación y objeto
 
-Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el primero (1) de diciembre de dos mil veintiséis (2026), en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Mediante este instrumento aclaran el cómputo del segundo pago y modifican expresamente, de común acuerdo, los vencimientos del saldo financiado. La operación recae sobre las bienhechurías y derechos posesorios identificados en EL COMPROMISO, parcela Z21-E, de 456,20 m², comunidad Indio Macomaco, sector Valle Fresco Sur, calle Araguaney, municipio San Diego, estado Carabobo, y no sobre dominio registrado del terreno.
+Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el 1 de diciembre de 2026, en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Mediante este instrumento aclaran el plazo del segundo pago, modifican expresamente los vencimientos del saldo y eligen su otorgamiento privado con dos testigos. La operación recae sobre las bienhechurías y derechos posesorios identificados en EL COMPROMISO, parcela Z21-E, de 456,20 m², comunidad Indio Macomaco, sector Valle Fresco Sur, calle Araguaney, municipio San Diego, estado Carabobo, y no sobre dominio registrado del terreno.
 
 ## SEGUNDA. Rectificación del plazo del segundo pago
 
@@ -28,7 +28,7 @@ Cuota 5/6: período del 1 al 7 de mayo de 2027; vencimiento: 7 de mayo de 2027; 
 
 Cuota 6/6: período del 1 al 7 de junio de 2027; vencimiento: 7 de junio de 2027; importe: USD 5.000,00; saldo de capital tras el pago íntegro: USD 0,00.
 
-Las partes sustituyen expresamente, para estas cuotas, la previsión de la cláusula segunda, numeral 3, que fijaba los vencimientos en el mismo día calendario del segundo pago. La primera cuota vence el 7 de enero de 2027 aunque el segundo pago y la entrega de llaves se realizan el 31 de diciembre de 2026. El último vencimiento ordinario es el 7 de junio de 2027. Las cuotas se mantienen libres de intereses de financiamiento mientras se paguen puntualmente. Este acuerdo no incrementa el precio ni el capital.
+Las partes sustituyen expresamente, para estas cuotas, la previsión de la cláusula segunda, numeral 3, que fijaba los vencimientos en el mismo día calendario del segundo pago. La primera cuota vence el 7 de enero de 2027. Las fechas de las cuotas quedan fijadas de forma expresa y no se desplazan por consignar a mano la fecha efectiva de otorgamiento. El vencimiento del segundo pago permanece fijado en el 31 de diciembre de 2026. El último vencimiento ordinario es el 7 de junio de 2027. Las cuotas se mantienen libres de intereses de financiamiento mientras se paguen puntualmente. Este acuerdo no incrementa el precio ni el capital.
 
 ## CUARTA. Mora y conservación de los diez días para la aceleración
 
@@ -38,17 +38,21 @@ El pago es puntual hasta el día 7 inclusive del mes correspondiente. Si queda i
 
 El reconocimiento de deuda y las seis letras de cambio reflejarán exactamente estos vencimientos. Las letras representan la misma obligación, no capital adicional, y se devolverán canceladas al satisfacerse cada cuota. En caso de diferencia sobre el cronograma o el cómputo de mora aquí regulados, prevalece esta adenda por haber sido acordada y suscrita por las cuatro partes.
 
-## SEXTA. Ratificación y otorgamiento definitivo
+## SEXTA. Elección expresa de la modalidad privada con testigos
 
-Se mantienen sin modificación las restantes estipulaciones de EL COMPROMISO en lo que sean legalmente procedentes. En particular, no se modifica el plazo de cinco (05) días hábiles siguientes al pago efectivo de la sexta y última cuota, completando USD 75.000,00, para otorgar el documento definitivo, el finiquito y la autorización comunal. Este instrumento no constituye por sí solo recibo de pago ni entrega de llaves; tales hechos se acreditan en sus respectivos documentos. La adenda forma parte complementaria de EL COMPROMISO y surtirá efectos por su otorgamiento por las cuatro partes.
+Las cuatro partes eligen de común acuerdo el otorgamiento del Reconocimiento de Deuda y Obligación de Pago del Saldo del Precio de manera privada con dos testigos, conforme a la alternativa contemplada en la cláusula tercera de EL COMPROMISO. LOS VENDEDORES aceptan expresamente esa modalidad, junto con las seis letras de cambio correctamente suscritas y entregadas, como cumplimiento del requisito documental previo a la entrega de llaves.
 
-## Lugar y fecha
+En lo que concierne a esta obligación, las referencias de EL COMPROMISO a instrumento autenticado, garantía o deuda notariada y a finiquito de esa deuda quedan sustituidas, por acuerdo de las cuatro partes, por el reconocimiento privado con testigos y su correspondiente finiquito privado. No se presume por ello que exista autenticación, hipoteca, garantía real ni los efectos procesales propios de un instrumento notarial. Los títulos valores conservan los requisitos y efectos que legalmente les correspondan.
 
-En Valencia, estado Carabobo, a los treinta y un (31) días del mes de diciembre de dos mil veintiséis (2026).
+## SÉPTIMA. Ratificación y otorgamiento definitivo
+
+Se ratifican las estipulaciones de EL COMPROMISO no modificadas expresamente, en cuanto sean legalmente procedentes. Se conserva el plazo de cinco (05) días hábiles siguientes al pago efectivo de la sexta y última cuota, completando USD 75.000,00, para otorgar el documento definitivo, el finiquito privado y la autorización comunal. Esta adenda requiere la firma de las cuatro partes y no acredita por sí sola pagos ni entrega de llaves.
 
 ## Firmas de las partes
 
-Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las partes rubricarán cada página y sus anexos, y firmarán con sus huellas dactilares al pie.
+Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares en presencia de los dos testigos identificados al pie.
+
+En Valencia, estado Carabobo, a los ______ de ____________________ de __________.
 
 ## LOS VENDEDORES
 
@@ -84,16 +88,20 @@ Firma: ____________________   Huella: __________
 
 ## TESTIGOS
 
-1. Nombre: ____________________  C.I.: ____________________
+1. Nombre completo: __________________________________________________
 
-Domicilio: ______________________________________________
+C.I.: ____________________
 
-Firma: ____________________
+Domicilio: ____________________________________________________________
+
+Firma: ______________________________
 
 
 
-2. Nombre: ____________________  C.I.: ____________________
+2. Nombre completo: __________________________________________________
 
-Domicilio: ______________________________________________
+C.I.: ____________________
 
-Firma: ____________________
+Domicilio: ____________________________________________________________
+
+Firma: ______________________________

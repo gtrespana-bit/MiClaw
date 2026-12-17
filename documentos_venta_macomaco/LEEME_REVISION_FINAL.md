@@ -1,54 +1,76 @@
-# Documentos de venta — edición para impresión
+# Documentos privados para firma con dos testigos
 
-## Condiciones incorporadas
+## Fuentes y datos completos
 
-- Compromiso firmado el **1 de diciembre de 2026**, fecha confirmada por el usuario.
-- Segundo pago de USD 40.000 y entrega de llaves **previstos para el 31 de diciembre de 2026**. Los instrumentos 01, 02 y 04 se preparan para ese acto; no acreditan que ya haya ocurrido.
-- Saldo de USD 30.000 en **seis cuotas de USD 5.000**, pagaderas del **1 al 7 de enero a junio de 2027**, ambos inclusive.
-- Vencimientos: **07/01, 07/02, 07/03, 07/04, 07/05 y 07/06 de 2027**. Mora desde el día 8 y aceleración desde el día 18 si subsiste el impago, conservando los diez días contractuales.
-- Adquisición de los derechos: **50 % para cada comprador**.
+Se ha vuelto a examinar el PDF de seis páginas del compromiso de 1 de diciembre de 2026, comprobando que no contiene anexos internos. Se usan sus nombres, identificaciones, precio, descripción, áreas, ubicación y antecedente privado de adquisición de 2025, junto con las confirmaciones expresas del usuario. No se han investigado identidades privadas de testigos ni inventado referencias bancarias, coordenadas, números de protocolos o fechas de cobro.
 
-## Modificación contractual expresa
+El usuario confirma que existe el levantamiento topográfico firmado que integra el compromiso como Anexo Único y que la firma será **privada con dos testigos**, cuyos datos se completarán a bolígrafo. El plano no se ha aportado para su lectura: se identifica por remisión inequívoca al Anexo Único del compromiso y debe incorporarse físicamente como copia legible rubricada cuando el documento lo exige.
 
-El calendario del 1 al 7 no figuraba en el compromiso. El documento 04 es ahora una **aclaratoria y adenda modificatoria**, que rectifica los treinta días continuos y sustituye expresamente los vencimientos originales. No es una modificación unilateral ya ejecutada: requiere firma de las cuatro partes. El acta y el reconocimiento recogen el mismo cronograma, incluido el primer vencimiento del 7 de enero de 2027.
+## Únicos espacios manuscritos
 
-## Uso y firma
+- Fecha efectiva de otorgamiento al cierre de cada documento o constancia independiente.
+- Firmas y huellas.
+- Nombre completo, cédula, domicilio y firma de los dos testigos.
 
-Se han retirado las marcas editoriales de los documentos. Esto no certifica su validez jurídica ni convierte hechos previstos en hechos realizados. El abogado debe revisar las cuestiones jurídicas y los anexos antes de la firma.
+No quedan casillas de negocio, contactos, números notariales, fechas de cobro, cuentas, inventarios o referencias de operaciones por cumplimentar. No se ha sustituido información desconocida por declaraciones de buen estado, inexistencia de deudas o recepción de operaciones no verificadas. Los recibos y comprobantes se conservan separadamente; no es necesario transcribir sus referencias en el definitivo para que la declaración de recepción íntegra tenga sentido.
 
-Los campos de constancia se completan con datos verdaderos: hora, medios y referencias de pago, identificación de testigos, inventario, datos de títulos y Notaría, fechas efectivas de los abonos y del otorgamiento final. No pueden deducirse del compromiso ni sustituirse con los vencimientos.
+La fecha no se repite en las primeras páginas ni en el cuerpo como una fecha ficticia de otorgamiento. Permanecen impresas las fechas históricas y los **vencimientos contractuales**, que no son espacios de firma. Cada constancia independiente incluida en el documento 03 tiene su propio cierre, fecha y firmas.
 
-El documento definitivo, la autorización comunal y el finiquito final **no se firman al entregar las llaves**. Solo se suscriben cuando su declaración de pago completo sea cierta. Su fecha de otorgamiento se consigna al realizarse el acto; no se ha inventado una fecha de pago efectivo para junio de 2027. Se mantiene el plazo de cinco días hábiles tras el pago efectivo de la sexta y última cuota.
+## Importes y calendario que no cambian
 
-El plano firmado y las seis letras de cambio deben existir y cumplir sus requisitos. No están sustituidos por el clausulado. Los puntos pendientes de revisión jurídica del compromiso original se detallan en la guía y no se han eliminado por un cambio de presentación.
+- Precio: **USD 75.000**.
+- Arras recibidas al firmar el compromiso: **5.000 USDT**, equivalentes por acuerdo a USD 5.000.
+- Segundo pago: **USD 40.000**, con vencimiento el **31/12/2026**; el acta y reconocimiento solo se firman tras su recepción efectiva.
+- Saldo: **USD 30.000** en seis cuotas de **USD 5.000**.
+- Períodos de pago: del **1 al 7 de enero a junio de 2027**, ambos inclusive.
+- Vencimientos: **07/01, 07/02, 07/03, 07/04, 07/05 y 07/06 de 2027**.
+- Mora desde el día **8** y aceleración desde el **18** si subsiste el impago.
+- Adquisición: **50 % de los derechos para cada comprador**.
 
-## Archivos e impresión
+Consignar a mano una fecha de firma distinta no desplaza los vencimientos ni subsana por sí solo un incumplimiento anterior. No antedatar documentos.
 
-Cada documento se conserva en Word editable, Markdown de lectura y PDF. La guía se mantiene separada del clausulado. El PDF consolidado contiene la guía y los cuatro documentos con sus constancias complementarias.
+## Adenda y modalidad privada
 
-Todos los archivos se configuran en **tamaño A4 (210 × 297 mm), como el compromiso original**. Imprimir al 100 %. Si se modifica Word, exportar de nuevo a PDF y comprobar la paginación antes de firmar.
+El documento 04 modifica expresamente el calendario y elige la alternativa privada con dos testigos. También armoniza, por acuerdo de las cuatro partes, las menciones del compromiso a instrumento autenticado, deuda notariada y su finiquito. No se limita a corregir el error de los treinta días. Las modificaciones requieren que las cuatro partes suscriban la adenda.
 
-## Comprobaciones
+No se presenta el instrumento privado como autenticado ni se atribuye mérito ejecutivo o garantía real por ese solo hecho. El abogado debe revisar los efectos de la modalidad elegida.
 
-Se comprueban la aritmética (5.000 + 40.000 + 6 × 5.000 = 75.000), el cronograma uniforme, los saldos, la correspondencia entre formatos y la agrupación de las firmas. No se certifican firmas, facultades de disposición, título, cargas, legalidad vigente ni autenticación notarial.
+## Orden y condiciones de firma
+
+1. Revisar los textos con el abogado e incorporar el plano donde corresponde.
+2. Las cuatro partes firman la adenda con dos testigos.
+3. Recibir efectivamente el segundo pago y otorgar el reconocimiento y las seis letras de cambio correctamente preparadas y aceptadas.
+4. Firmar el acta y entregar las llaves una vez cumplidas sus condiciones.
+5. Documentar cada cuota y devolver su letra cancelada.
+6. Solo después del pago completo, firmar el definitivo, autorización comunal y finiquito privado, con accesorios exigibles satisfechos, títulos devueltos y documentación entregada según sus declaraciones. No firmar una declaración de saldo cero si no es cierta.
+
+**Las seis letras de cambio siguen siendo exigidas por lo pactado y no están incluidas como formularios en este paquete.** El reconocimiento no las sustituye. La existencia de los textos completos no significa que se hayan cumplido todos los actos y entregas previos a la operación.
+
+Se conserva el plazo de cinco días hábiles siguientes al pago efectivo de la sexta y última cuota para otorgar el definitivo. Se transmiten bienhechurías y derechos posesorios, no dominio registrado del terreno.
+
+## Simplificación de campos y anexos
+
+Se retiraron el cuadro opcional de inventario y el modelo genérico de recibo en blanco, sin declarar que no existan desperfectos, muebles pactados o deudas. Cualquier acuerdo adicional sobre bienes muebles, trabajos o estado debe documentarse por escrito. Se identifican los antecedentes de 2025 y constancias por remisión al compromiso, y el Consejo Comunal por su competencia territorial, sin inventar una denominación registral concreta.
+
+La revisión jurídica de la cláusula penal incompleta, intereses, indemnización de ocupación, honorarios, facultades de disposición, régimen patrimonial, derechos de terceros y normativa aplicable sigue siendo necesaria. Retirar casillas no resuelve ni convalida esos extremos.
+
+## Archivos, impresión y membrete
+
+Cada documento se conserva en Word editable, Markdown de lectura y PDF. Se mantiene **A4 (210 × 297 mm)**, texto negro, cuerpo de 11 puntos, interlineado amplio y estilo similar al original. Imprimir al 100 %. Tras editar Word, exportar de nuevo y revisar la paginación.
+
+Se reproduce el membrete «Luis A. Guzmán P.» e «I.P.S.A. N° 236.552» por instrucción expresa del usuario, sin copiar firma ni sello ni afirmar revisión o aprobación profesional ya otorgadas. La guía se mantiene sin membrete.
 
 ## Privacidad
 
-El usuario autorizó expresamente publicar los documentos completos tras conocer el carácter público del repositorio e indicó que lo cambiaría a privado por su cuenta. No se ha cambiado su visibilidad. La posterior privatización no elimina posibles copias de terceros. El PDF original aportado no se ha incorporado.
-
-## Diseño similar al compromiso original
-
-Esta edición cambia la presentación, no los acuerdos económicos ni los vencimientos. Se usa texto negro de 11 puntos, interlineado amplio de 24 puntos, párrafos justificados, cláusulas con encabezado en negrita dentro del párrafo, márgenes de 57,6 puntos y tamaño A4. Se retiraron los colores y los encabezados decorativos. Las hojas de firmas mantienen interlineado más compacto para agrupar a las partes y testigos en una página.
-
-Por instrucción expresa del usuario se reproduce el membrete textual del original: «Luis A. Guzmán P.» e «I.P.S.A. N° 236.552», al inicio de los documentos y de los formularios separados. No se incorpora a la guía de uso. La tipografía del cuerpo en Word es Arial y en PDF su equivalente de aspecto Helvetica; el original utiliza Tahoma. No se han copiado firmas ni sellos ni se afirma que el abogado haya aprobado o revisado esta edición.
+El usuario autorizó expresamente publicar los documentos completos tras ser advertido del carácter público del repositorio e indicó que cambiaría su visibilidad por su cuenta. No se ha cambiado la visibilidad. La privatización posterior no elimina copias que terceros hayan descargado. El PDF original aportado no se ha incorporado al repositorio.
 
 ## Paginación PDF
 
 | Archivo | Páginas |
 | --- | ---: |
-| `00_Guia_revision.pdf` | 2 |
-| `01_Acta_entrega_condicionada.pdf` | 6 |
-| `02_Reconocimiento_deuda.pdf` | 7 |
-| `03_Venta_cesion_definitiva.pdf` | 9 |
+| `00_Guia_revision.pdf` | 3 |
+| `01_Acta_entrega_condicionada.pdf` | 5 |
+| `02_Reconocimiento_deuda.pdf` | 5 |
+| `03_Venta_cesion_definitiva.pdf` | 10 |
 | `04_Aclaratoria_30_dias.pdf` | 4 |
-| `Paquete_venta_bienhechurias_REVISION.pdf` | 28 |
+| `Paquete_venta_bienhechurias_REVISION.pdf` | 27 |
