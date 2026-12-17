@@ -2,7 +2,7 @@
 
 ## Modalidad elegida y campos manuscritos
 
-El usuario ha confirmado el otorgamiento privado con dos testigos y la existencia del levantamiento topográfico firmado. Los documentos contienen los datos disponibles y el cronograma completo. Solo quedan espacios de fecha de otorgamiento al cierre, firmas, huellas e identificación de los dos testigos, que se completan a bolígrafo por indicación expresa del usuario. Antes de concluir cada acto deben estar cumplimentados esos datos de forma legible y rubricarse las páginas y el anexo.
+Por indicación expresa del usuario, solo el reconocimiento de deuda (documento 02) incorpora dos testigos. Sus datos se completan a bolígrafo al firmarlo. El acta de entrega, la adenda, el documento definitivo, la autorización comunal y el finiquito se preparan para firma privada de las partes, sin bloques de testigos. En esos documentos solo quedan la fecha al cierre, firmas y huellas. El usuario confirma la existencia del levantamiento topográfico firmado. Antes de concluir cada acto deben cumplimentarse los campos manuscritos que correspondan y rubricarse las páginas y el anexo. La distribución de firmas es una instrucción de preparación documental, no un dictamen sobre requisitos legales; el abogado debe validar su procedencia.
 
 ## Datos comprobados y alcance de la comprobación
 
@@ -14,7 +14,7 @@ La fecha de firma se consigna una sola vez al cierre de cada instrumento indepen
 
 ## Adenda que deben aceptar las cuatro partes
 
-El documento 04 no es una mera corrección tipográfica: además de los treinta días continuos, incorpora el nuevo calendario del 1 al 7 y la elección privada con dos testigos, armonizando las referencias del compromiso a instrumentos autenticados o deuda notariada. Esas modificaciones solo vinculan a todas las partes si las cuatro suscriben la adenda. El abogado debe revisar específicamente la coherencia y los efectos de esta elección. No se afirma que el documento privado tenga autenticación ni el mismo mérito procesal que un instrumento notarial.
+El documento 04 no es una mera corrección tipográfica: además de los treinta días continuos, incorpora el nuevo calendario del 1 al 7 y la elección privada con dos testigos solo para el reconocimiento de deuda, armonizando las referencias del compromiso a instrumentos autenticados o deuda notariada. Los restantes instrumentos se preparan para firma de las partes sin testigos. Esas modificaciones solo vinculan a todas las partes si las cuatro suscriben la adenda. El abogado debe revisar específicamente la coherencia y los efectos de esta elección. No se afirma que el documento privado tenga autenticación ni el mismo mérito procesal que un instrumento notarial.
 
 ## Plano y demás documentación
 

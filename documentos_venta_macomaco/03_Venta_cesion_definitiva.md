@@ -52,7 +52,7 @@ ODELIS ALEJANDRA OCHOA VASQUEZ adquiere una participación indivisa del cincuent
 
 LOS VENDEDORES declaran totalmente pagado y extinguido por cumplimiento el capital de USD 30.000,00 objeto del reconocimiento de deuda, íntegramente comprendido en el precio recibido. Declaran asimismo satisfechos los accesorios de esa obligación que efectivamente se hubieren causado y resultaren legalmente exigibles, sin saldo pendiente por intereses de mora, penalidades ni gastos de cobro derivados de ella. Otorgan finiquito total exclusivamente de dicha obligación y sus accesorios, sin extenderlo a hechos o responsabilidades distintos.
 
-Las seis letras numeradas del 1/6 al 6/6 han sido pagadas y canceladas. LOS COMPRADORES declaran haber recibido los seis originales cancelados, ya sea al pagarse cada cuota o al completarse su devolución en este acto. Queda extinguida la obligación que representan y no procede nuevo cobro de los importes satisfechos. Se entrega el reconocimiento de deuda con constancia de cancelación y se suscribe la constancia separada de finiquito que acompaña este documento. Todo ello se otorga de manera privada con testigos, según lo convenido en LA ADENDA.
+Las seis letras numeradas del 1/6 al 6/6 han sido pagadas y canceladas. LOS COMPRADORES declaran haber recibido los seis originales cancelados, ya sea al pagarse cada cuota o al completarse su devolución en este acto. Queda extinguida la obligación que representan y no procede nuevo cobro de los importes satisfechos. Se entrega el reconocimiento de deuda con constancia de cancelación y se suscribe la constancia separada de finiquito que acompaña este documento. La venta definitiva y su finiquito se otorgan de manera privada por las cuatro partes; la intervención de testigos queda circunscrita al reconocimiento de deuda, según LA ADENDA.
 
 ## SÉPTIMA. Tenencia, estado y documentación entregada
 
@@ -74,7 +74,7 @@ Anexo Único: copia legible y rubricada por las cuatro partes del levantamiento 
 
 ## Firmas de las partes
 
-Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares en presencia de los dos testigos identificados al pie.
+Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares.
 
 En Valencia, estado Carabobo, a los ______ de ____________________ de __________.
 
@@ -110,27 +110,6 @@ C.I. N.º V-22.406.086
 
 Firma: ____________________   Huella: __________
 
-## TESTIGOS
-
-1. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
-
-2. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
 ## AUTORIZACIÓN SEPARADA AL CONSEJO COMUNAL
 
 Al Consejo Comunal competente de la comunidad Indio Macomaco, sector Valle Fresco Sur, municipio San Diego, estado Carabobo.
@@ -149,24 +128,6 @@ ODELIS ALEJANDRA OCHOA VASQUEZ — Firma y huella: ____________________
 
 JUAN DAVID OSSA ALVAREZ — Firma y huella: ____________________
 
-1. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
-
-2. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
 ## CONSTANCIA SEPARADA DE FINIQUITO DEL SALDO FINANCIADO
 
 Comparecemos RUBÉN ROMERO RAMOS, de nacionalidad española, mayor de edad, titular del pasaporte español N.º PAF069299, y KAREN KATIUSKA PINTO HERNANDEZ, venezolana, mayor de edad, titular de la cédula de identidad N.º V-20.794.917, actuando en nombre propio, en adelante LOS VENDEDORES; y ODELIS ALEJANDRA OCHOA VASQUEZ, venezolana, mayor de edad, titular de la cédula de identidad N.º V-24.647.534, y JUAN DAVID OSSA ALVAREZ, venezolano, mayor de edad, titular de la cédula de identidad N.º V-22.406.086, actuando en nombre propio, en adelante LOS COMPRADORES.
@@ -175,7 +136,7 @@ LOS VENDEDORES declaran que LOS COMPRADORES han satisfecho íntegramente el capi
 
 El capital financiado está comprendido en el precio total de USD 75.000,00, íntegramente recibido, y no constituye un pago adicional. Los accesorios efectivamente causados y legalmente exigibles de ese financiamiento se encuentran satisfechos, sin saldo pendiente. LOS VENDEDORES otorgan finiquito total de la obligación financiada y sus accesorios, con el alcance de la cláusula sexta del documento definitivo de esta negociación.
 
-Las letras 1/6 a 6/6, de USD 5.000,00 cada una, están pagadas, canceladas y restituidas a LOS COMPRADORES. Esta constancia y el documento definitivo acreditan una misma extinción de deuda, no pagos adicionales. El presente finiquito se otorga de manera privada con los dos testigos identificados al pie.
+Las letras 1/6 a 6/6, de USD 5.000,00 cada una, están pagadas, canceladas y restituidas a LOS COMPRADORES. Esta constancia y el documento definitivo acreditan una misma extinción de deuda, no pagos adicionales. El presente finiquito se otorga de manera privada por las cuatro partes, sin intervención de testigos en este acto.
 
 En Valencia, estado Carabobo, a los ______ de ____________________ de __________.
 
@@ -186,21 +147,3 @@ KAREN KATIUSKA PINTO HERNANDEZ — Firma y huella: ____________________
 ODELIS ALEJANDRA OCHOA VASQUEZ — Firma y huella: ____________________
 
 JUAN DAVID OSSA ALVAREZ — Firma y huella: ____________________
-
-1. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
-
-2. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________

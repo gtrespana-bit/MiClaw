@@ -6,7 +6,7 @@ RUBÉN ROMERO RAMOS, de nacionalidad española, mayor de edad, titular del pasap
 
 ## PRIMERA. Antecedente y objeto
 
-Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el 1 de diciembre de 2026, en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Asimismo, suscriben la Aclaratoria y Adenda Modificatoria del Plazo del Segundo Pago, Cronograma del Saldo y Modalidad Privada de Otorgamiento, suscrita por las mismas partes en ejecución de EL COMPROMISO, en adelante LA ADENDA. En cumplimiento de ambos instrumentos documentan, mediante la presente acta privada con testigos, la entrega material condicionada de las bienhechurías y sus llaves, sin otorgar todavía la venta y cesión definitivas.
+Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el 1 de diciembre de 2026, en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Asimismo, suscriben la Aclaratoria y Adenda Modificatoria del Plazo del Segundo Pago, Cronograma del Saldo y Modalidad Privada de Otorgamiento, suscrita por las mismas partes en ejecución de EL COMPROMISO, en adelante LA ADENDA. En cumplimiento de ambos instrumentos documentan, mediante la presente acta privada, la entrega material condicionada de las bienhechurías y sus llaves, sin otorgar todavía la venta y cesión definitivas.
 
 ## SEGUNDA. Identificación del bien
 
@@ -44,7 +44,7 @@ Anexo Único: copia legible del levantamiento topográfico firmado incorporado a
 
 ## Firmas de las partes
 
-Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares en presencia de los dos testigos identificados al pie.
+Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares.
 
 En Valencia, estado Carabobo, a los ______ de ____________________ de __________.
 
@@ -79,23 +79,3 @@ JUAN DAVID OSSA ALVAREZ
 C.I. N.º V-22.406.086
 
 Firma: ____________________   Huella: __________
-
-## TESTIGOS
-
-1. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
-
-2. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________

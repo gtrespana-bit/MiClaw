@@ -6,7 +6,7 @@ RUBÉN ROMERO RAMOS, de nacionalidad española, mayor de edad, titular del pasap
 
 ## PRIMERA. Identificación y objeto
 
-Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el 1 de diciembre de 2026, en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Mediante este instrumento aclaran el plazo del segundo pago, modifican expresamente los vencimientos del saldo y eligen su otorgamiento privado con dos testigos. La operación recae sobre las bienhechurías y derechos posesorios identificados en EL COMPROMISO, parcela Z21-E, de 456,20 m², comunidad Indio Macomaco, sector Valle Fresco Sur, calle Araguaney, municipio San Diego, estado Carabobo, y no sobre dominio registrado del terreno.
+Las partes celebraron el Compromiso Bilateral Privado de Compraventa de Bienhechurías y Cesión de Derechos Posesorios suscrito por las mismas partes en Valencia, estado Carabobo, el 1 de diciembre de 2026, en adelante EL COMPROMISO, cuyo precio total es de setenta y cinco mil dólares de los Estados Unidos de América (USD 75.000,00). Mediante este instrumento aclaran el plazo del segundo pago, modifican expresamente los vencimientos del saldo y eligen la modalidad privada con dos testigos exclusivamente para el reconocimiento de deuda. La operación recae sobre las bienhechurías y derechos posesorios identificados en EL COMPROMISO, parcela Z21-E, de 456,20 m², comunidad Indio Macomaco, sector Valle Fresco Sur, calle Araguaney, municipio San Diego, estado Carabobo, y no sobre dominio registrado del terreno.
 
 ## SEGUNDA. Rectificación del plazo del segundo pago
 
@@ -42,7 +42,7 @@ El reconocimiento de deuda y las seis letras de cambio reflejarán exactamente e
 
 Las cuatro partes eligen de común acuerdo el otorgamiento del Reconocimiento de Deuda y Obligación de Pago del Saldo del Precio de manera privada con dos testigos, conforme a la alternativa contemplada en la cláusula tercera de EL COMPROMISO. LOS VENDEDORES aceptan expresamente esa modalidad, junto con las seis letras de cambio correctamente suscritas y entregadas, como cumplimiento del requisito documental previo a la entrega de llaves.
 
-En lo que concierne a esta obligación, las referencias de EL COMPROMISO a instrumento autenticado, garantía o deuda notariada y a finiquito de esa deuda quedan sustituidas, por acuerdo de las cuatro partes, por el reconocimiento privado con testigos y su correspondiente finiquito privado. No se presume por ello que exista autenticación, hipoteca, garantía real ni los efectos procesales propios de un instrumento notarial. Los títulos valores conservan los requisitos y efectos que legalmente les correspondan.
+En esta obligación, las menciones de EL COMPROMISO a instrumento autenticado, garantía o deuda notariada y su finiquito se entienden sustituidas, por acuerdo de las cuatro partes, por el reconocimiento privado con dos testigos y su finiquito privado. Los testigos intervienen solo en el reconocimiento de deuda; los demás instrumentos se suscriben únicamente por las partes. Esta modalidad no constituye autenticación, hipoteca ni garantía real, ni atribuye por sí sola efectos procesales notariales. Los títulos valores mantienen sus requisitos y efectos legales.
 
 ## SÉPTIMA. Ratificación y otorgamiento definitivo
 
@@ -50,7 +50,7 @@ Se ratifican las estipulaciones de EL COMPROMISO no modificadas expresamente, en
 
 ## Firmas de las partes
 
-Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares en presencia de los dos testigos identificados al pie.
+Se firman tres (03) ejemplares de un mismo tenor y a un solo efecto. Las cuatro partes rubricarán cada página y el Anexo Único cuando corresponda, y firmarán con sus huellas dactilares.
 
 En Valencia, estado Carabobo, a los ______ de ____________________ de __________.
 
@@ -85,23 +85,3 @@ JUAN DAVID OSSA ALVAREZ
 C.I. N.º V-22.406.086
 
 Firma: ____________________   Huella: __________
-
-## TESTIGOS
-
-1. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
-
-
-
-2. Nombre completo: __________________________________________________
-
-C.I.: ____________________
-
-Domicilio: ____________________________________________________________
-
-Firma: ______________________________
