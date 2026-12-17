@@ -1,0 +1,4 @@
+# Conservar los documentos exactamente, sin conversión de finales de línea.
+*.pdf binary
+*.docx binary
+*.md text eol=lf
